@@ -1,0 +1,12 @@
+# Wiki
+
+This wiki serves as a central hub for project-related information and coding standards. It contains comprehensive documentation on our project's activities and provides clear guidelines for maintaining high-quality code. It's a valuable resource for all team members to ensure consistency and efficiency in our development processes.
+
+## On boarding
+
+Here are the fundamental aspects that any developer or QA professional starting to work on the project should consider. This will help them grasp the project's essence and align with the team's practices, ultimately maximizing the outcomes.
+
+- [Definition of ready](/pages/DOR.md)
+- [Definition of done](/pages/DOD.md)
+- [Branching and commits](/pages/Branching_and_commits.md)
+- [Development workflow](/pages/Development_workflow.md)
