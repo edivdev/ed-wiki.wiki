@@ -1,5 +1,3 @@
-# Definition of ready
-
 The "Definition of ready" section establishes the necessary criteria for a task to be considered ready for the development team to work on. Each task should meet the following requirements:
 
 1. **Task description:**
