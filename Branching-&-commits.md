@@ -1,8 +1,3 @@
-# Table of content
-
-1. [Branch and commit naming](#branch-and-commit-naming)
-2. [Branching strategy](#branching-strategy)
-
 # Branch and commit naming
 [Content](#table-of-content) | [Next](#branching-strategy)
 
