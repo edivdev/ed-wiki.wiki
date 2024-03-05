@@ -6,7 +6,7 @@ This wiki serves as a central hub for project-related information and coding sta
 
 Here are the fundamental aspects that any developer or QA professional starting to work on the project should consider. This will help them grasp the project's essence and align with the team's practices, ultimately maximizing the outcomes.
 
-- [Definition of ready](../Definition-of-ready)
-- [Definition of done](../Definition-of-done)
-- [Branching and commits](../Branching-&-commits)
-- [Development workflow](../Development-workflow)
+- [Definition of ready](../wiki/Definition-of-ready)
+- [Definition of done](../wiki/Definition-of-done)
+- [Branching and commits](../wiki/Branching-&-commits)
+- [Development workflow](../wiki/Development-workflow)
