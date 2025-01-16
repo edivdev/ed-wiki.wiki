@@ -21,10 +21,10 @@ Commit Description: The description should be in the past tense and reflect the 
 - Branch: `PWA-64-next-auth-poc`
 - Branch: `EDW-456-add-first-project-documentation`
 - Branch: `SBE-54-improve-search-algorithm`
-- Commit: `PWA(#567): Implemented user registration functionality`
-- Commit: `PWA(#567): Corrected validation error in login form`
-- Commit: `EDW(#567): Added branching and commits wiki page`
-- Commit: `SBE(#567): Created new role for access control`
+- Commit: `PWA-567: Implemented user registration functionality`
+- Commit: `PWA-567: Corrected validation error in login form`
+- Commit: `EDW-567: Added branching and commits wiki page`
+- Commit: `SBE-567: Created new role for access control`
 
 # Branching Strategy
 [Prev](#branch-and-commit-naming) | [Content](#table-of-content) 
