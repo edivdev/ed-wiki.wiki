@@ -5,13 +5,10 @@ The "Definition of ready" section establishes the necessary criteria for a task 
 1. **Task description:**
    - Each task should have a clear and concise description explaining its purpose and context. The description should be understandable by all team members.
 
-2. **Maximum scope of the task:**
+1. **Maximum scope of the task:**
    - Each task must define its maximum scope precisely. This includes details about the specific functionalities or changes planned to be implemented. The scope should be clear enough to avoid misunderstandings during development.
 
-3. **Acceptance criteria:**
-   - Acceptance criteria set the specific requirements that must be met to consider the task completed. These criteria should be measurable and verifiable, allowing everyone involved to evaluate whether they have been met satisfactorily.
-
-4. **Task categories:**
+1. **Task categories:**
    - Tasks can belong to the following categories:
      - Feature
      - Bug
@@ -27,7 +24,6 @@ _**Category 1: Feature**_
 
 **_Category 2: Bug_**
 - The task must be testable, meaning there should be a clear way to verify its functionality.
-- Ordered and detailed steps for testing the task should be provided to validate that it meets the requirements.
 - A "Current Behavior" description, accompanied by multimedia (screenshots, videos, etc.), should illustrate the bug in action.
 - An "Expected Behavior" description should specify the correct behavior that is expected.
 - "Steps to Reproduce Bug" should provide a detailed sequence of actions to replicate the bug.
