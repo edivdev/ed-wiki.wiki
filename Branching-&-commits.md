@@ -13,7 +13,7 @@ Branch Naming Format: `[Project prefix uppercase]-[#task]-minimal_description`
 ### Commit Naming:
 Descriptive and consistent commit messages are essential to tracking progress and understanding changes made to the codebase. The following convention will be followed:
 
-Commit Naming Format: `[Project prefix uppercase]([#task]): Title of the task description`
+Commit Naming Format: `[Project prefix uppercase]-[#task]: Commited changes description.`
 
 Commit Description: The description should be in the past tense and reflect the changes made in the commit in a clear and concise manner.
 
